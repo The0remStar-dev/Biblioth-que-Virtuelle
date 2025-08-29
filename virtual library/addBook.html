@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>virtual library</title>
+  </head>
+<body>
+    <h1>Ajouter un livre</h1>
+    <form id="bookForm">
+        <label for="titre">Titre :</label>
+        <input type="text" id="titre" name="titre" required>
+
+        <label for="auteur">Auteur :</label>
+        <input type="text" id="auteur" name="auteur" required>
+
+        <label for="pages">Nombre de pages :</label>
+        <input type="number" id="pages" name="pages" min="1" required>
+
+        <label for="image">URL de l'image :</label>
+        <input type="url" id="image" name="image" placeholder="https://exemple.com/image.jpg" required>
+
+        <label for="lu">Le livre a t'il été lu ? :</label>
+        <input type="checkbox" id="lu" name="lu">
+            
+        
+
+       
+    </form>
+
+    <button id="button-submit-bb" >Ajouter le livre</button>
+
+    <a href="library.html">⬅ Retour à la bibliothèque</a>
+
+
+    <script type="module" src="scripts/addBook.js"></script>
+    
+    <link rel="stylesheet" href="styles/addBook.css">
+  </body>
+</html>
